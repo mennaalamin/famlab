@@ -1,0 +1,302 @@
+.menna {
+    background-color: transparent;
+    color: white;
+    font-family: cursive;
+    font-weight: 400;
+    font-size: 120%;
+}
+
+.navHomeSC {
+    width: 70%;
+    margin: auto;
+
+}
+
+.navHomeSC div {
+    margin-bottom: 10px;
+}
+
+.navHomeSC a {
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.navHomeSC button {
+    color: white;
+    background-color: #fd0d61;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+
+
+/* start header section */
+.headerHomeSC {
+    background-image: url(../img/download.jpg);
+    background-size: cover;
+    height: 100vh;
+
+}
+
+.headerHomeSC h1 {
+    color: white;
+    font-size: 40px;
+    font-weight: 200;
+    font-family: monospace;
+    background-color: rgba(3, 127, 92, 0.359);
+    width: 350px;
+    padding: 20px;
+    border-radius: 20px;
+    height: 300px;
+
+}
+
+/* end header section */
+
+
+
+/* start main section */
+
+.mainHomeSC h2 {
+    color: #212121;
+    font-family: cursive;
+    font-weight: 400;
+    font-size: 200%;
+    margin-top: 50px;
+    margin-bottom: 20px;
+
+}
+
+.mainHomeSC hr {
+    border: none;
+    width: 20%;
+    margin: auto;
+    background-color: hsl(30.8deg 75.1% 48.82%);
+    height: 7px;
+    margin-bottom: 100px;
+
+}
+
+
+.mainHomeSC img {
+
+    width: 80%;
+    margin-bottom: 50px;
+    margin-top: 50px;
+
+}
+
+.mainHomeSC p {
+    font-size: 100%;
+    font-family: cursive;
+    font-weight: 500;
+}
+
+
+.mainHomeSC h3 {
+    color: hsl(185.38deg 31.2% 50.98%);
+    font-family: cursive;
+    font-size: 150%;
+    font-weight: 400;
+}
+
+/* end main section */
+
+
+/* start health care home section */
+
+.healthCareHomeSC {
+    background-image: url(../img/Path\ 62.png), url(../img/i-love-my-job-so-much_329181-2178.png);
+    background-size: cover;
+    height: 800px;
+    background-position: center;
+
+}
+
+
+.healthCareHomeSC h2 {
+    color: white;
+    margin: auto;
+    margin-bottom: 76px;
+    text-align: center;
+    font-size: 232%;
+    font-family: cursive;
+    font-weight: 100;
+}
+
+.healthCareHomeSCDDD {
+    height: 500px;
+}
+
+.healthCareHomeSC img {
+    height: 250px;
+
+}
+
+.healthCareHomeSC h4 {
+    font-size: 136%;
+    color: rgb(33, 179, 198);
+    font-weight: 400;
+    margin-top: 20px;
+    padding-left: 10px;
+}
+
+
+.healthCareHomeSC p {
+    color: #2121216e;
+    font-size: 110%;
+    text-align: center;
+    margin-top: 10px;
+    line-height: 1.4;
+
+}
+
+/* end health care home section */
+
+
+/* start footer section */
+
+.footerHomeSC {
+    background-color: #0f7b64;
+    border-radius: 150px 150px 0px 0px;
+    height: 500px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    color: white;
+}
+
+.footerHomeSC h3 {
+   color:#fc6d6d
+}
+
+.footerHomeSC a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin-top: 10px;
+}
+
+
+
+/* end footer section */
+
+/* start media queries for tablet devices */
+@media (min-width:1025px){
+    .menna img{ 
+    width:15%;
+    
+   margin-left: 100px;
+    margin-top: 10px;
+}
+.menna ul{
+    margin-left: 250px;
+}
+
+.menna button{
+    margin-left:100px
+}
+
+}
+@media (max-width: 1024px) {
+    .menna img {
+        width:20%;
+        margin-left: 0;
+     
+    }
+.menna a{width: 100px;
+padding-left: 10px;}
+    .navHomeSC {
+        width: 90%;
+        padding-top: 5px;
+    }
+
+    .navHomeSC img {
+        width: 150px;
+        margin-bottom: 10px;
+
+    }
+
+    .navHomeSC a {
+        margin-left: 10px;
+        margin-right: 10px;
+
+    }
+
+    .navHomeSC button {
+        margin-top: 10px;
+    }
+
+    .headerHomeSC {
+        width: 100%;
+        height: 600px;
+        background-position: right top;
+
+    }
+
+    .headerHomeSC h1 {
+        margin: auto;
+        margin-top: 50px;
+        width: 60%;
+        font-size: xx-large;
+        height: 200px;
+        padding: 10px;
+
+    }
+
+    .mainHomeSC hr {
+        width: 50%;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .mainHomeSC img {
+        width: 90%;
+        margin-top: 30px;
+        margin-left: 20px;
+
+    }
+
+    .healthCareHomeSC {
+        height: 800px;
+    }
+
+    .healthCareHomeSC h2 {
+        margin-top: 50px;
+        font-size: 150%;
+
+    }
+
+    .healthCareHomeSC img {
+        height: 200px;
+
+    }
+
+    .healthCareHomeSC h4 {
+        font-size: 100%;
+
+    }
+}
+
+/* end media queries for tablet devices */
+
+
+
+/* start media queries for mobile devices */
+@media(max-width: 767px) {
+
+    .healthCareHomeSC {
+        height: 2600px;
+    }
+
+    .healthCareHomeSC img {
+        height: 250px;
+
+    }
+
+    .footerHomeSC {
+        height: 1000px;
+    }
+}
+
+/* end media queries for mobile devices */
